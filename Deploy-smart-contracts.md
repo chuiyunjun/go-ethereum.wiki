@@ -33,7 +33,7 @@ You will see the directory structure is like:
 - 4. ```truffle.js```: Truffle [configuration file](https://trufflesuite.com/docs/truffle/reference/configuration)
 
 modify ```truffle-config.js``` file to make it compatible with the private blockchain as follow:
-```json 
+```
 /**
  * Use this file to configure your truffle project. It's seeded with some
  * common settings for different networks and features like migrations,
