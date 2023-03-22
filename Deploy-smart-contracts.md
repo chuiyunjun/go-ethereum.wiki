@@ -106,6 +106,8 @@ module.exports = {
 };
 ```
 
+First, open another terminal tab to starting mining on private eth blockchain.
+
 compile 
 ```shell
 truffle compile
