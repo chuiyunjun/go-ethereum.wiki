@@ -12,7 +12,7 @@ Build Geth binary.
 ```shell
 make all
 ```
-put geth binary into the environment variable. Add the following line into ```*~/.bashrc``` file
+put geth binary into the environment variable. Add the following line into ```~/.bashrc``` file
 ```shell
 export PATH=$PATH:~/go-ethereum/build/bin
 ```
