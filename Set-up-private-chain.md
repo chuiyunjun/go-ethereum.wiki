@@ -102,18 +102,18 @@ Press Ctrl+d to exit the console
 ```shell
 geth console --identity "miner1" --networkid 1004051250 --datadir miner1 --nodiscover --mine --http --http.port 8545 --port 30303 --http.api "eth,net,web3,admin,personal,miner" --miner.etherbase 0x4420429f87dc42023eddda17566faee2d8e18976 --allow-insecure-unlock --unlock 4420429f87dc42023eddda17566faee2d8e18976
 ```
-- 1. identity: you name it arbitrarily. 
-- 2. networkid: you name it, as long as it does not conflict with any one in https://chainlist.org/
-- 3. datadir: the data directory
-- 4. nodiscover: stop seeking for peers and avoid related logs generated periodically
-- 5. mine: enable mining
-- 6. http: after release 1.10, --rpc is removed.
-- 7. http.port: port of local http server. default is 8545
-- 8. port: default if 30303
-- 9. http.api: APIs are exposed. For contracts deployment use.
-- 10. miner.etherbase: set the etherbase of mining account
-- 11. allow-insecure-unlock: allow unlock account by specifying id in args:
-- 12. unlock: the id of the account to be unlocked; set accounts[0] here; check it by commands mentioned above.
+- 1. ```identity```: you name it arbitrarily. 
+- 2. ```networkid```: you name it, as long as it does not conflict with any one in https://chainlist.org/
+- 3. ```datadir```: the data directory
+- 4. ```nodiscover```: stop seeking for peers and avoid related logs generated periodically
+- 5. ```mine```: enable mining
+- 6. ```http```: after release 1.10, --rpc is removed.
+- 7. ```http.port```: port of local http server. default is 8545
+- 8. ```port```: default if 30303
+- 9. ```http.api```: APIs are exposed. For contracts deployment use.
+- 10. ```miner.etherbase```: set the etherbase of mining account
+- 11. ```allow-insecure-unlock```: allow unlock account by specifying id in args:
+- 12. ```unlock```: the id of the account to be unlocked; set accounts[0] here; check it by commands mentioned above.
 
 After entering the console:
 ```
